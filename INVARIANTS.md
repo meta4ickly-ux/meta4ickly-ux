@@ -45,6 +45,15 @@ Publish: HOLD for anything not already public. Pay: OFF.
   *tested*, not *proven* safe; dependency CVE/outdated checks
   need a feed and stay an explicit open gap until receipted.
 
+- **I12 — Exact legal/money text never shrinks.** Compression
+  (token diet) applies only to non-exact spans. Money amounts,
+  rates, invoice/contract/account numbers, money/legal dates, and
+  legal-clause sentences are segmented out before compression,
+  reinserted verbatim, and verified by SHA-256 manifest; any
+  altered/dropped span refuses the output. One wrong invoice or
+  contract number outweighs any token saving — exact text is the
+  trust core, compression is the wrapper around it.
+
 ## Changing this file
 
 Weakening any invariant requires Jem's exact verdict naming the
