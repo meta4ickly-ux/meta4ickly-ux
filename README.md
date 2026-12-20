@@ -25,3 +25,22 @@
 - LinkedIn: [meta4ickly](https://www.linkedin.com/in/meta4ickly)
 - YouTube: @jemstur — home of the JeTstream playlist 🎶
 - Instagram: @quez.knox
+
+## How to read this profile
+
+Publish: HOLD for anything not already public. Pay: OFF.
+
+- Every project claim here links to a receipted repo or artifact.
+  No receipt, no claim; no sales, user-count, or testimonial claims
+  without a public receipt.
+- **Creators first.** Collaborators and creators keep their name,
+  credit, and ownership wherever their work appears.
+- **Dual cannon (Twin Cannon):** Jev = evil/build lane, Pikachu =
+  good/counter-check lane, Jem = pilot and only verdict. Jev builds;
+  Pikachu independently re-reads the same receipts. Both cannons must
+  state the same facts, the same holds, and the same next step before
+  anything moves. If they disagree, everything holds — publish HOLD,
+  Pay OFF — until Jem decides. Neither cannon is Judge/Pay.
+- Current state: see `STATUS.md`. End states required before any
+  public move: see `ENDS.md`.
+- No secrets, private, family, or financial information belongs here.
